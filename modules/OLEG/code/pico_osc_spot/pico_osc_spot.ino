@@ -50,7 +50,7 @@
 //  SETTINGS
 // =====================================================================
 
-const char* NAME          = "oleg";             // unique per node: a-z, 0-9 and -
+const char* NAME          = "olivier";             // unique per node: a-z, 0-9 and -
 const char* WIFI_SSID     = "MOCK";
 const char* WIFI_PASS     = "BlockedAndLoaded";
 const char* OTA_PASSWORD  = "change-me";         // asked when updating over WiFi
